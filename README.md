@@ -17,7 +17,7 @@ Like most of my projects, this is really just a neat proof of concept.
 sudo apt install cc65 make python3
 ```
 
-**A Super Mario Bros. ROM**, obviously (MD5 `811b027eaf99c2def7b933c5208636de`). The build reads the game's CHR data straight out of it.
+**The base ROM**, obviously (MD5 `811b027eaf99c2def7b933c5208636de`). The build reads the game's CHR data straight out of it.
 
 **The disassembly**, see Setup below.
 
@@ -34,3 +34,13 @@ cp "/path/to/Super Mario Bros. (World).nes" smb-disassembly/
 make            # -> main.nes
 make clean
 ```
+
+## Hardware
+
+If you really want to try this yourself:
+- Two Famicoms + FCNS units (ideally rev11+)
+- Two [Flash-FNS](https://github.com/benboldtumd/flash-fns) carts, or any FCNS flash cart for running custom software
+- A phone line simulator (either DLE-200B or DLE-300) or **an actual landline** (untested)
+- Phone cables, of course
+
+Live demo using a DLE-200B phone sim: https://youtu.be/xiyCKUl93Uo?t=3007
