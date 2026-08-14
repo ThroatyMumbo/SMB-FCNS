@@ -1,0 +1,14 @@
+__pycache__/
+.directory
+
+# The base ROM and its disassembly are the builder's to supply.
+smb-disassembly/
+
+# Bench instruments and their output; this repo builds the ROM and nothing else.
+tools/
+music/
+captures/
+
+*.nes
+*.o
+*.dbg
